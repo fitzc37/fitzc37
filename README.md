@@ -4,17 +4,15 @@
 
 **Software engineering student at USIU, building practical applications and exploring cybersecurity, communications, and networking.**
 
-[Portfolio website](https://fitzc37.github.io/fitzc37/) · [Explore my work](#selected-projects) · [Technical toolkit](#technical-toolkit) · [Connect](#connect)
+[Portfolio website](https://fitz-charles-portfolio.netlify.app/) · [Explore my work](#selected-projects) · [Technical toolkit](#technical-toolkit) · [Connect](#connect)
 
 </div>
 
 ## About me
 
-I’m currently studying software engineering at USIU. I build applications that combine clear interfaces with practical functionality, including a productivity platform with authentication and cloud sync and websites for small businesses.
+I’m a software engineering student at USIU. I build practical applications and business websites, including a productivity platform with authentication and cloud sync.
 
-I’m interested in exploring cybersecurity and potentially communications and networking as my studies and career develop.
-
-I’m interested in software engineering opportunities where I can contribute to building useful, maintainable products.
+I’m exploring cybersecurity, communications, and networking, and I’m open to software engineering opportunities where I can contribute to useful, maintainable products.
 
 ## Selected projects
 
@@ -27,6 +25,15 @@ JavaScript · HTML · CSS · Supabase
 
 <a href="https://cadence-planner-ke.netlify.app"><img src="./assets/projects/cadence-dashboard.jpg" alt="Cadence daily planning dashboard with a sample workspace" width="100%" /></a>
 <sub>Dashboard shown with sample data.</sub>
+
+### Portfolio website
+
+A fast, responsive portfolio featuring my software projects, client websites, technical focus, and contact details.
+
+[**Visit the portfolio**](https://fitz-charles-portfolio.netlify.app/) · [**Portfolio source**](https://github.com/fitzc37/Fitz-Charles-Software-Engineer)
+
+<a href="https://fitz-charles-portfolio.netlify.app/"><img src="./assets/projects/portfolio-preview.png" alt="Preview of Fitz Charles's software engineering portfolio" width="100%" /></a>
+<sub>Click the preview to open the live portfolio.</sub>
 
 ### Business websites
 
