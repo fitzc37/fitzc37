@@ -1,8 +1,8 @@
 <div align="center">
 
-<img src="./assets/profile-banner.svg" alt="Fitz Charles — Software Engineer | Web Applications and Product Development" width="100%" />
+<img src="./assets/profile-banner.svg" alt="Fitz Charles — Software Engineering Student at USIU" width="100%" />
 
-**Software engineer building web applications and digital experiences for real-world needs.**
+**Software engineering student at USIU, building practical applications and exploring cybersecurity, communications, and networking.**
 
 [Portfolio website](https://fitzc37.github.io/fitzc37/) · [Explore my work](#selected-projects) · [Technical toolkit](#technical-toolkit) · [Connect](#connect)
 
@@ -10,7 +10,9 @@
 
 ## About me
 
-I build web experiences that combine clear interfaces with practical functionality. My work spans a productivity application with authentication and cloud sync, along with websites for small businesses.
+I’m currently studying software engineering at USIU. I build applications that combine clear interfaces with practical functionality, including a productivity platform with authentication and cloud sync and websites for small businesses.
+
+I’m interested in exploring cybersecurity and potentially communications and networking as my studies and career develop.
 
 I’m interested in software engineering opportunities where I can contribute to building useful, maintainable products.
 
@@ -50,10 +52,17 @@ JavaScript · HTML · CSS · Supabase
 
 ## Engineering interests
 
+**Current areas of practice**
+
 - Building responsive, accessible interfaces
 - Designing practical application workflows
 - Integrating authentication and persistent data
 - Improving maintainability through modular code
+
+**Future areas of interest**
+
+- Cybersecurity and secure software development
+- Communications and computer networking
 
 ## Connect
 
