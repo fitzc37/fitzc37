@@ -68,7 +68,7 @@ JavaScript · HTML · CSS · Supabase
 
 I’m open to software engineering opportunities and collaborations.
 
-[**GitHub profile**](https://github.com/fitzc37) · [**Explore all repositories**](https://github.com/fitzc37?tab=repositories)
+[**GitHub profile**](https://github.com/fitzc37) · [**Start a public conversation**](https://github.com/fitzc37/fitzc37/issues/new) · [**Explore all repositories**](https://github.com/fitzc37?tab=repositories)
 
 ---
 
