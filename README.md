@@ -4,7 +4,7 @@
 
 **Software engineer building web applications and digital experiences for real-world needs.**
 
-[Explore my work](#selected-projects) · [Technical toolkit](#technical-toolkit) · [Connect](#connect)
+[Portfolio website](https://fitzc37.github.io/fitzc37/) · [Explore my work](#selected-projects) · [Technical toolkit](#technical-toolkit) · [Connect](#connect)
 
 </div>
 
