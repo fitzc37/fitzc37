@@ -1,0 +1,18 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="1000" height="300" viewBox="0 0 1000 300" role="img" aria-labelledby="title desc">
+<title id="title">Fitz Charles — Software Engineer</title>
+<desc id="desc">A dark blue banner with a flowing teal line pattern.</desc>
+<defs>
+ <linearGradient id="bg" x2="1" y2="1"><stop stop-color="#101b30"/><stop offset="1" stop-color="#123b49"/></linearGradient>
+ <linearGradient id="line"><stop stop-color="#4386b6"/><stop offset="1" stop-color="#62e3c5"/></linearGradient>
+ <pattern id="grid" width="30" height="30" patternUnits="userSpaceOnUse"><path d="M 30 0 H 0 V 30" fill="none" stroke="#9ac9d3" stroke-opacity=".09"/></pattern>
+ <clipPath id="clip"><rect width="1000" height="300" rx="18"/></clipPath>
+</defs>
+<g clip-path="url(#clip)">
+ <rect width="1000" height="300" fill="url(#bg)"/><rect width="1000" height="300" fill="url(#grid)"/>
+ <g fill="none" stroke="url(#line)" stroke-width="1.3"><path d="M 590 72 C 680 72, 700 -8, 780 14 S 905 102, 1010 26" opacity="0.22"/><path d="M 590 80 C 680 80, 700 0, 780 22 S 905 110, 1010 34" opacity="0.24"/><path d="M 590 88 C 680 88, 700 8, 780 30 S 905 118, 1010 42" opacity="0.27"/><path d="M 590 96 C 680 96, 700 16, 780 38 S 905 126, 1010 50" opacity="0.29"/><path d="M 590 104 C 680 104, 700 24, 780 46 S 905 134, 1010 58" opacity="0.32"/><path d="M 590 112 C 680 112, 700 32, 780 54 S 905 142, 1010 66" opacity="0.34"/><path d="M 590 120 C 680 120, 700 40, 780 62 S 905 150, 1010 74" opacity="0.36"/><path d="M 590 128 C 680 128, 700 48, 780 70 S 905 158, 1010 82" opacity="0.39"/><path d="M 590 136 C 680 136, 700 56, 780 78 S 905 166, 1010 90" opacity="0.41"/><path d="M 590 144 C 680 144, 700 64, 780 86 S 905 174, 1010 98" opacity="0.44"/><path d="M 590 152 C 680 152, 700 72, 780 94 S 905 182, 1010 106" opacity="0.46"/><path d="M 590 160 C 680 160, 700 80, 780 102 S 905 190, 1010 114" opacity="0.48"/><path d="M 590 168 C 680 168, 700 88, 780 110 S 905 198, 1010 122" opacity="0.51"/><path d="M 590 176 C 680 176, 700 96, 780 118 S 905 206, 1010 130" opacity="0.53"/><path d="M 590 184 C 680 184, 700 104, 780 126 S 905 214, 1010 138" opacity="0.56"/><path d="M 590 192 C 680 192, 700 112, 780 134 S 905 222, 1010 146" opacity="0.58"/><path d="M 590 200 C 680 200, 700 120, 780 142 S 905 230, 1010 154" opacity="0.60"/><path d="M 590 208 C 680 208, 700 128, 780 150 S 905 238, 1010 162" opacity="0.63"/><path d="M 590 216 C 680 216, 700 136, 780 158 S 905 246, 1010 170" opacity="0.65"/><path d="M 590 224 C 680 224, 700 144, 780 166 S 905 254, 1010 178" opacity="0.68"/><path d="M 590 232 C 680 232, 700 152, 780 174 S 905 262, 1010 186" opacity="0.70"/><path d="M 590 240 C 680 240, 700 160, 780 182 S 905 270, 1010 194" opacity="0.72"/><path d="M 590 248 C 680 248, 700 168, 780 190 S 905 278, 1010 202" opacity="0.75"/><path d="M 590 256 C 680 256, 700 176, 780 198 S 905 286, 1010 210" opacity="0.77"/><path d="M 590 264 C 680 264, 700 184, 780 206 S 905 294, 1010 218" opacity="0.80"/><path d="M 590 272 C 680 272, 700 192, 780 214 S 905 302, 1010 226" opacity="0.82"/></g>
+ <path d="M 54 65 H 90" stroke="#62e3c5" stroke-width="3" stroke-linecap="round"/>
+ <text x="54" y="104" fill="#72e5ca" font-family="Arial,Helvetica,sans-serif" font-size="14" font-weight="700" letter-spacing="3">ENGINEERING PORTFOLIO</text>
+ <text x="50" y="172" fill="#f4f8ff" font-family="Arial,Helvetica,sans-serif" font-size="62" font-weight="700">Fitz Charles</text>
+ <text x="54" y="214" fill="#c7d8e8" font-family="Arial,Helvetica,sans-serif" font-size="25">Software Engineer</text>
+ <text x="54" y="256" fill="#91b6c5" font-family="Arial,Helvetica,sans-serif" font-size="15" letter-spacing="1">WEB APPLICATIONS  /  PRODUCT DEVELOPMENT</text>
+</g></svg>
