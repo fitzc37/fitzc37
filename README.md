@@ -16,11 +16,24 @@ I’m interested in software engineering opportunities where I can contribute to
 
 ## Selected projects
 
-| Project | What I built | Technologies |
-| --- | --- | --- |
-| [**Cadence**](https://github.com/fitzc37/Cadence) | A personal planning and productivity platform with task and habit tracking, onboarding, authentication, and cloud synchronization. | JavaScript · HTML · CSS · Supabase |
-| [**VIQ Electrical Solutions**](https://github.com/fitzc37/VIQ-S-Electrical-Solutions) | A business website presenting electrical services and project galleries through a responsive interface. | HTML · CSS · JavaScript |
-| [**Pizza Chick ’n Crust**](https://github.com/fitzc37/pizza-chick-n-crust) | A restaurant website with a browsable menu, pricing, and a cart interface. | HTML · CSS · JavaScript |
+### [Cadence](https://github.com/fitzc37/Cadence)
+
+A personal planning and productivity platform with task and habit tracking, onboarding, authentication, and cloud synchronization.
+
+[**Live demo**](https://cadence-planner-ke.netlify.app) · [**Source code**](https://github.com/fitzc37/Cadence)  
+JavaScript · HTML · CSS · Supabase
+
+<a href="https://cadence-planner-ke.netlify.app"><img src="./assets/projects/cadence-dashboard.jpg" alt="Cadence daily planning dashboard with a sample workspace" width="100%" /></a>
+<sub>Dashboard shown with sample data.</sub>
+
+### Business websites
+
+| VIQ Electrical Solutions | Pizza Chick ’n Crust |
+| --- | --- |
+| [![VIQ Electrical website homepage](./assets/projects/viq.jpg)](https://viq-s-electrical-solutions.vercel.app) | [![Pizza Chick ’n Crust restaurant homepage](./assets/projects/pizza.jpg)](https://fitzc37.github.io/pizza-chick-n-crust/) |
+| Electrical services website with service information and project galleries. | Restaurant website with a menu, pricing, and cart interface. |
+| HTML · CSS · JavaScript | HTML · CSS · JavaScript |
+| [Live demo](https://viq-s-electrical-solutions.vercel.app) · [Source](https://github.com/fitzc37/VIQ-S-Electrical-Solutions) | [Live demo](https://fitzc37.github.io/pizza-chick-n-crust/) · [Source](https://github.com/fitzc37/pizza-chick-n-crust) |
 
 ## Technical toolkit
 
