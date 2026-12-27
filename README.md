@@ -16,6 +16,15 @@ I’m exploring cybersecurity, communications, and networking, and I’m open to
 
 ## Selected projects
 
+### [Rate My Lecturers · USIU-Africa](https://usiu-lecturer-ratings.netlify.app/)
+
+A live student feedback product built for a real campus community. This project brings together semester-aware ratings, an installable student app, a Supabase-backed data model, deployment, and a separate private dashboard for aggregate usage. It is the clearest example in my portfolio of carrying a product from idea into an operating service. The project is independent and is not officially affiliated with USIU-Africa; student enrollment is not verified.
+
+[**Open the live app**](https://usiu-lecturer-ratings.netlify.app/) · [**Read the project case study**](https://github.com/fitzc37/Fitz-Charles-Software-Engineer/blob/main/docs/rate-my-lecturers-case-study.md) · [**See the project in my portfolio**](https://fitz-charles-portfolio.netlify.app/#work)
+
+<a href="https://usiu-lecturer-ratings.netlify.app/"><img src="./assets/projects/rml-preview.png" alt="Illustrated preview of Rate My Lecturers, the student feedback app" width="100%" /></a>
+<sub>Original project preview illustration; the image does not contain live student data.</sub>
+
 ### [Cadence](https://github.com/fitzc37/Cadence)
 
 A personal planning and productivity platform with task and habit tracking, onboarding, authentication, and cloud synchronization.
@@ -37,12 +46,18 @@ A fast, responsive portfolio featuring my software projects, client websites, te
 
 ### Business websites
 
+These projects show the customer-facing side of the work: clear service information, product browsing, and useful paths to contact or purchase.
+
 | VIQ Electrical Solutions | Pizza Chick ’n Crust |
 | --- | --- |
 | [![VIQ Electrical website homepage](./assets/projects/viq.jpg)](https://viq-s-electrical-solutions.vercel.app) | [![Pizza Chick ’n Crust restaurant homepage](./assets/projects/pizza.jpg)](https://fitzc37.github.io/pizza-chick-n-crust/) |
 | Electrical services website with service information and project galleries. | Restaurant website with a menu, pricing, and cart interface. |
 | HTML · CSS · JavaScript | HTML · CSS · JavaScript |
 | [Live demo](https://viq-s-electrical-solutions.vercel.app) · [Source](https://github.com/fitzc37/VIQ-S-Electrical-Solutions) | [Live demo](https://fitzc37.github.io/pizza-chick-n-crust/) · [Source](https://github.com/fitzc37/pizza-chick-n-crust) |
+
+Additional public business work: [Scented By Us](https://scentedbyus.netlify.app/) · [Pork City Pork & Go source](https://github.com/fitzc37/porkcityporkandgoofficial)
+
+The lowercase Pizza Chick ’n Crust repository above is the current version; the separate mixed-case repository is an older duplicate.
 
 ## Technical toolkit
 
