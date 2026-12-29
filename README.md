@@ -41,7 +41,7 @@ A fast, responsive portfolio featuring my software projects, client websites, te
 
 [**Visit the portfolio**](https://fitz-charles-portfolio.netlify.app/) · [**Portfolio source**](https://github.com/fitzc37/Fitz-Charles-Software-Engineer)
 
-<a href="https://fitz-charles-portfolio.netlify.app/"><img src="./assets/projects/portfolio-preview.png" alt="Preview of Fitz Charles's software engineering portfolio" width="100%" /></a>
+<a href="https://fitz-charles-portfolio.netlify.app/"><img src="./assets/projects/portfolio-preview-v2.png" alt="Preview of Fitz Charles's software engineering portfolio" width="100%" /></a>
 <sub>Click the preview to open the live portfolio.</sub>
 
 ### Business websites
